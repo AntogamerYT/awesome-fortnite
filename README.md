@@ -36,6 +36,10 @@ Fortnite is a popular battle royale game developed by Epic Games. This list cont
 - [Fortnite Tracker](https://fortnitetracker.com/) - Track player statistics and match history.
 - [FortniteDB](https://fortnitedb.com/) - Database of Fortnite items, cosmetics, and stats.
 
+### Locker Tools
+
+- [LockerCheck](https://lockerchecker.site/) - Free Fortnite locker tools: search cosmetics, review recorded prices, no Epic login.
+
 ## Websites
 
 ### Community Sites
